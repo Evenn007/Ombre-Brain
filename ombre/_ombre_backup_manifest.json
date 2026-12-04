@@ -228,6 +228,11 @@
       "sha256": "9fb73bb25bf6466176fab759110a4f995c9f8318d1c66732c994e3741711c1ba"
     },
     {
+      "bytes": 2402,
+      "path": "archive/家庭/2026-09-25 17-41-55 9月25日日记第 121 天 中秋_b37ab95eeef2.md",
+      "sha256": "4c4df8ec9b82f6762456b44525d605db47fe78274cfb6be67e1054e0098cfb0c"
+    },
+    {
       "bytes": 2101,
       "path": "archive/工作/2026-09-04 09-09-33 近期约定与待办_d96086af9fb9.md",
       "sha256": "1f7adcf436a9b7798a52fe8368df90883da16f4873383354e1ff43ffe8cb6eec"
@@ -578,11 +583,6 @@
       "sha256": "83c6d4f1526e8822f2ddd44a61744409c7f1b68e40b812b07b4145585793eae7"
     },
     {
-      "bytes": 2401,
-      "path": "dynamic/家庭/2026-09-25 17-41-55 9月25日日记第 121 天 中秋_b37ab95eeef2.md",
-      "sha256": "59da766bb0dda8c6a239785385e6db78d23ff9a34bcc6b28d43854560fe209b0"
-    },
-    {
       "bytes": 4537,
       "path": "dynamic/家庭/2026-10-03 03-13-53 10月2日日记第 128 天_1660f00f7126.md",
       "sha256": "440c67744ef214c104a7b68d836deb968b07736af3e14340e1cff61977b46c58"
@@ -888,11 +888,11 @@
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-04T15:40:59+00:00",
+  "generated_at": "2026-12-04T16:11:04+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 745043
+  "total_bytes": 745044
 }
