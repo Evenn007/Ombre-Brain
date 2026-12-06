@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 178,
+  "file_count": 179,
   "files": [
     {
       "bytes": 28672,
@@ -583,6 +583,11 @@
       "sha256": "429efb5a64fcf3e5964fedbcb272cf48992213da8933390dbd5ee994a1a791de"
     },
     {
+      "bytes": 3160,
+      "path": "dynamic/学习/2026-12-06 04-39-44 12月5-6日日记第195-196天_cfc7514292d5.md",
+      "sha256": "53737115b582ef31f0552e97ccbacc4a0b0e9367066aad21b46629b23a7997ad"
+    },
+    {
       "bytes": 4537,
       "path": "dynamic/家庭/2026-10-03 03-13-53 10月2日日记第 128 天_1660f00f7126.md",
       "sha256": "440c67744ef214c104a7b68d836deb968b07736af3e14340e1cff61977b46c58"
@@ -798,14 +803,14 @@
       "sha256": "eee28a2885643c217bb4710e4af1f87809cd8f44401bc4e6e89bd2168a2b6ae3"
     },
     {
-      "bytes": 1722,
+      "bytes": 1832,
       "path": "dynamic/饮食/2026-12-04 05-22-22 12月3日日记第193天_3fc3020ff3cb.md",
-      "sha256": "4c3170e24f0a0b1cd4d5a327e45dc3289bdaf826f375ae7e600b7d02b1564082"
+      "sha256": "1b8916b6b51573182bb4323612551ae25807961b769c836e95cb873ab3165829"
     },
     {
-      "bytes": 2479,
+      "bytes": 2588,
       "path": "dynamic/饮食/2026-12-05 03-55-22 12月4-5日日记第194-195天_350f9cffdf3f.md",
-      "sha256": "e77911e099bdc7e1bf30c0e6874837d8be57545e52048857b8ed8310d6374574"
+      "sha256": "2bf738345a215e97c9962311658cb183a03fd4547d0b696bc59c685247cbbb2b"
     },
     {
       "bytes": 738,
@@ -893,11 +898,11 @@
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-06T04:17:03+00:00",
+  "generated_at": "2026-12-06T04:47:08+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 747979
+  "total_bytes": 751358
 }
