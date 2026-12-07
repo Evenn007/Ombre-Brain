@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 179,
+  "file_count": 180,
   "files": [
     {
       "bytes": 28672,
@@ -583,9 +583,9 @@
       "sha256": "429efb5a64fcf3e5964fedbcb272cf48992213da8933390dbd5ee994a1a791de"
     },
     {
-      "bytes": 3160,
+      "bytes": 3270,
       "path": "dynamic/学习/2026-12-06 04-39-44 12月5-6日日记第195-196天_cfc7514292d5.md",
-      "sha256": "53737115b582ef31f0552e97ccbacc4a0b0e9367066aad21b46629b23a7997ad"
+      "sha256": "e698f8159e2230feb3dc018b9bd5e4fc775b92a1da5b9bb922a7e93fea4a15b2"
     },
     {
       "bytes": 4537,
@@ -616,6 +616,11 @@
       "bytes": 1780,
       "path": "dynamic/居家/2026-11-23 00-42-14 11月22日日记第182天_3d995ef03eeb.md",
       "sha256": "0a5d454c260881e861034fa86cab427315627a7c7bcba54ee9d400ecff91855f"
+    },
+    {
+      "bytes": 1381,
+      "path": "dynamic/居家/2026-12-07 04-19-03 12月6-7日日记第196-197天_eac75482c73e.md",
+      "sha256": "7645366066ce846cd918a48ce562e3e642693450cd223af08fba2f4e8d4fb896"
     },
     {
       "bytes": 1949,
@@ -898,11 +903,11 @@
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-07T03:50:50+00:00",
+  "generated_at": "2026-12-07T04:20:55+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 751359
+  "total_bytes": 752850
 }
