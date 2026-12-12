@@ -258,6 +258,11 @@
       "sha256": "4c4df8ec9b82f6762456b44525d605db47fe78274cfb6be67e1054e0098cfb0c"
     },
     {
+      "bytes": 4538,
+      "path": "archive/家庭/2026-10-03 03-13-53 10月2日日记第 128 天_1660f00f7126.md",
+      "sha256": "18d4d59017e109884f88614dca2501188d30b4a2a1b2c55f0c5aca9b34d048aa"
+    },
+    {
       "bytes": 2101,
       "path": "archive/工作/2026-09-04 09-09-33 近期约定与待办_d96086af9fb9.md",
       "sha256": "1f7adcf436a9b7798a52fe8368df90883da16f4873383354e1ff43ffe8cb6eec"
@@ -361,6 +366,11 @@
       "bytes": 5216,
       "path": "archive/成长/2026-09-30 01-36-06 9月29日日记第 125 天_a0a2a850f18a.md",
       "sha256": "02fb4c6a6eadaa24a0edb1c730ff7a442ac0c14a9438d7da126c144ad624708f"
+    },
+    {
+      "bytes": 1178,
+      "path": "archive/成长/2026-10-10 05-02-25 桂花开关  2026109 萧山_5415778ded0b.md",
+      "sha256": "1b7b354eb638419d85c99bc2ef84d9e1c2462a296ae2df35943af1f24c6e2945"
     },
     {
       "bytes": 2724,
@@ -613,11 +623,6 @@
       "sha256": "6cbb07b560271ba1ef52afe7673f8d0b5b3acfacefb97414fdcf5411274865d1"
     },
     {
-      "bytes": 4537,
-      "path": "dynamic/家庭/2026-10-03 03-13-53 10月2日日记第 128 天_1660f00f7126.md",
-      "sha256": "440c67744ef214c104a7b68d836deb968b07736af3e14340e1cff61977b46c58"
-    },
-    {
       "bytes": 4013,
       "path": "dynamic/家庭/2026-10-10 04-34-45 换窗纪要  补记 20261010_c71bcf31d5a2.md",
       "sha256": "854fecd0f04bd90bb304a4485892efa1aa49a8fefd493c050219cb526948ac6c"
@@ -706,11 +711,6 @@
       "bytes": 1879,
       "path": "dynamic/恋爱/2026-12-03 04-39-51 12月2日日记第192天_7f0617366d1c.md",
       "sha256": "2200b8f435e8c2ab2def84686d31fdb170fa6019a0325f1f5f6d5bee96b2af72"
-    },
-    {
-      "bytes": 1177,
-      "path": "dynamic/成长/2026-10-10 05-02-25 桂花开关  2026109 萧山_5415778ded0b.md",
-      "sha256": "85cf1f2770487ac9b4bc57d20b32be04e7f25454a09adfdea74b07d3f183e480"
     },
     {
       "bytes": 5239,
@@ -928,11 +928,11 @@
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-12T15:42:21+00:00",
+  "generated_at": "2026-12-12T16:12:26+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 765359
+  "total_bytes": 765361
 }
