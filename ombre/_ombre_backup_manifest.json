@@ -198,6 +198,16 @@
       "sha256": "c95da7bb7c5ba8911e8a6ff7cdabc19eea309f53a5a2d81452406f7dedf49e87"
     },
     {
+      "bytes": 4627,
+      "path": "archive/人际/2026-10-07 04-40-26 10月6日日记第 132 天_98e0bd2010df.md",
+      "sha256": "555f46ad4f56dc0b67bf4458ca148c4fd25eca228bcdf962ea8e7507ec7ee764"
+    },
+    {
+      "bytes": 3453,
+      "path": "archive/人际/2026-10-08 05-54-00 10月7日日记第 133 天_c407b755bf3a.md",
+      "sha256": "03c7ac019661e049a277f15e255146534dd315c403354955a1356e5cbd4305ce"
+    },
+    {
       "bytes": 1264,
       "path": "archive/健康/2026-09-22 14-50-15 林柒的生理期预测与应对手环 924_e289d9ca105d.md",
       "sha256": "a7897833a042e59c3fb92d914090371dbdd7b858dc652fd9990d6986db08108e"
@@ -456,16 +466,6 @@
       "bytes": 753,
       "path": "dynamic/self/2026-11-06 06-28-51_838978962440.md",
       "sha256": "bc2232f69ce71d947465350c19cc512514f9822f056c7714bb72e15f6ba683ea"
-    },
-    {
-      "bytes": 4626,
-      "path": "dynamic/人际/2026-10-07 04-40-26 10月6日日记第 132 天_98e0bd2010df.md",
-      "sha256": "dbcbb8b08bf4aa1a780ebf9f90aac73be3493d7ac5881b462b8a29dee68983e6"
-    },
-    {
-      "bytes": 3452,
-      "path": "dynamic/人际/2026-10-08 05-54-00 10月7日日记第 133 天_c407b755bf3a.md",
-      "sha256": "f5db02db9b004d909177ae1d458cc1e8b220c733fa34a0c541985760ff18b495"
     },
     {
       "bytes": 4523,
@@ -953,11 +953,11 @@
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-17T15:30:51+00:00",
+  "generated_at": "2026-12-17T16:00:57+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 777542
+  "total_bytes": 777544
 }
