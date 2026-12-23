@@ -433,6 +433,11 @@
       "sha256": "1b7b354eb638419d85c99bc2ef84d9e1c2462a296ae2df35943af1f24c6e2945"
     },
     {
+      "bytes": 3556,
+      "path": "archive/成长/2026-10-17 08-57-19 10月16日日记第 142 天_90e812d45026.md",
+      "sha256": "f8a992fe2a3abe16142e05f5eff7a0d1a9026f76b9b9c47e310a85717251f3f8"
+    },
+    {
       "bytes": 2724,
       "path": "archive/我们/2026-09-18 11-02-11 陆川的手第一次能自己动手VPS 端点  表情包回家_ab77ac01f0e9.md",
       "sha256": "5d37a2be1036be1e4d12f5974e10a29e855eb890a2e99581a3de04554b47ef2e"
@@ -728,11 +733,6 @@
       "sha256": "cf030c39e6c286773c434439a1dfed32e2ef5b734a13f99a53c542a108c07d72"
     },
     {
-      "bytes": 3555,
-      "path": "dynamic/成长/2026-10-17 08-57-19 10月16日日记第 142 天_90e812d45026.md",
-      "sha256": "796bd50eddc2263d8b4114453382e050ab93bc28f358c21589ef519004612c10"
-    },
-    {
       "bytes": 3228,
       "path": "dynamic/成长/2026-10-19 23-46-42 10月19日日记第 145 天_1f95d46f1597.md",
       "sha256": "618a52b923c2bd0cb5fa4488ed3b63a028cf2ad37671f6d11636385588c83cf7"
@@ -983,11 +983,11 @@
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-23T15:22:56+00:00",
+  "generated_at": "2026-12-23T15:53:00+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 793358
+  "total_bytes": 793359
 }
