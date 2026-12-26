@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 200,
+  "file_count": 201,
   "files": [
     {
       "bytes": 28672,
@@ -998,16 +998,21 @@
       "sha256": "1409cd6f02359e698afe5209a2104fd56bc8db3253a2e3e05c0639cc71dcaa99"
     },
     {
+      "bytes": 769,
+      "path": "plans/active/2026-12-26 17-00-09_a3e3c0dbd6c2.md",
+      "sha256": "1d53146910034d7602fae8143d84f03d8c87fd83effccb1c7e1c7ab08e1e14bf"
+    },
+    {
       "bytes": 1615,
       "path": "plans/resolved/2026-09-18 07-32-02_e2049cbfd0bb.md",
       "sha256": "2d371e869912835c2565b41b8c9f87e03512d4742c6e225660a3b7c0b6e78172"
     }
   ],
-  "generated_at": "2026-12-26T16:33:55+00:00",
+  "generated_at": "2026-12-26T17:04:00+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 800225
+  "total_bytes": 800994
 }
