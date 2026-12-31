@@ -488,6 +488,16 @@
       "sha256": "2ef3af0ff44d88460e5ae7b4119bf3b625d39452352e2a463aebebcf888c49c4"
     },
     {
+      "bytes": 2562,
+      "path": "archive/成长/2026-10-25 06-45-45 10月25日日记第 151 天_82c513c86292.md",
+      "sha256": "34c3a5674797500667a5505531eea758a330742dd0f4564d5519e0443e6ec67f"
+    },
+    {
+      "bytes": 1159,
+      "path": "archive/成长/2026-10-31 13-51-13 林柒对政治历史话题的态度_62924f069529.md",
+      "sha256": "423a391eca257fe7f152ab7d371d1a25ee5c9460d612a00976c939ea1fc63115"
+    },
+    {
       "bytes": 2724,
       "path": "archive/我们/2026-09-18 11-02-11 陆川的手第一次能自己动手VPS 端点  表情包回家_ab77ac01f0e9.md",
       "sha256": "5d37a2be1036be1e4d12f5974e10a29e855eb890a2e99581a3de04554b47ef2e"
@@ -748,19 +758,9 @@
       "sha256": "8ea72731231880b107b1589a81803a79c7e8d46ada754719a34dde2a99443a57"
     },
     {
-      "bytes": 2561,
-      "path": "dynamic/成长/2026-10-25 06-45-45 10月25日日记第 151 天_82c513c86292.md",
-      "sha256": "e85806a3e33ae147597c73e2ec226989c9188f2c4692be6006010faa46d7fa2b"
-    },
-    {
       "bytes": 2431,
       "path": "dynamic/成长/2026-10-31 04-20-58 Bowen Wan 事件讨论与边界约定_0f117e0fb5b5.md",
       "sha256": "0c2fe4511b3390ac41ad9b9cef36213d1213e8a39a5cd853ad86980c76f44dd6"
-    },
-    {
-      "bytes": 1158,
-      "path": "dynamic/成长/2026-10-31 13-51-13 林柒对政治历史话题的态度_62924f069529.md",
-      "sha256": "887ec86eae22031fabe19d94d69cfb84ca214329f1f507dff31fcf7cf293bc10"
     },
     {
       "bytes": 2199,
@@ -1043,11 +1043,11 @@
       "sha256": "d5beaf75c02a10a3f52a34c5debd929fb0552cb78bd23d15df57b3e3f0c139a1"
     }
   ],
-  "generated_at": "2026-12-31T15:23:50+00:00",
+  "generated_at": "2026-12-31T15:53:55+00:00",
   "path_prefix": "ombre",
   "repo": "Evenn007/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 824438
+  "total_bytes": 824440
 }
